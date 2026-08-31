@@ -1,0 +1,8 @@
+# Python
+__pycache__/
+*.pyc
+
+# Runtime scratch files created by the OUTCOMES feature
+# (Circuit.save_file("HOLDER") / ("HOLDER2")) - regenerated on demand
+HOLDER
+HOLDER2
